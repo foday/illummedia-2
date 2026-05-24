@@ -1,0 +1,6 @@
+{
+  "name": "Illummedia",
+  "description": "Enlightened Data SEO Agency offering Generative Engine Optimization (GEO) audits and RAG alignment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
